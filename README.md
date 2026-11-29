@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/nb5542-ui/leetcode-q/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/nb5542-ui/leetcode-q/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nb5542-ui/leetcode-q/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0410-split-array-largest-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/nb5542-ui/leetcode-q/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nb5542-ui/leetcode-q/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/nb5542-ui/leetcode-q/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/nb5542-ui/leetcode-q/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/nb5542-ui/leetcode-q/tree/master/0374-guess-number-higher-or-lower) |
 | [0400-nth-digit](https://github.com/nb5542-ui/leetcode-q/tree/master/0400-nth-digit) |
+| [0410-split-array-largest-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0410-split-array-largest-sum) |
 | [0475-heaters](https://github.com/nb5542-ui/leetcode-q/tree/master/0475-heaters) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nb5542-ui/leetcode-q/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0633-sum-of-square-numbers](https://github.com/nb5542-ui/leetcode-q/tree/master/0633-sum-of-square-numbers) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/nb5542-ui/leetcode-q/tree/master/0337-house-robber-iii) |
 | [0338-counting-bits](https://github.com/nb5542-ui/leetcode-q/tree/master/0338-counting-bits) |
 | [0357-count-numbers-with-unique-digits](https://github.com/nb5542-ui/leetcode-q/tree/master/0357-count-numbers-with-unique-digits) |
+| [0410-split-array-largest-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0410-split-array-largest-sum) |
 | [0978-longest-turbulent-subarray](https://github.com/nb5542-ui/leetcode-q/tree/master/0978-longest-turbulent-subarray) |
 ## Hash Table
 |  |
@@ -359,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/nb5542-ui/leetcode-q/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/nb5542-ui/leetcode-q/tree/master/0316-remove-duplicate-letters) |
 | [0409-longest-palindrome](https://github.com/nb5542-ui/leetcode-q/tree/master/0409-longest-palindrome) |
+| [0410-split-array-largest-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0410-split-array-largest-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/nb5542-ui/leetcode-q/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/nb5542-ui/leetcode-q/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/nb5542-ui/leetcode-q/tree/master/0561-array-partition) |
@@ -567,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/nb5542-ui/leetcode-q/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/nb5542-ui/leetcode-q/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/nb5542-ui/leetcode-q/tree/master/0724-find-pivot-index) |
