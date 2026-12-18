@@ -447,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0910-smallest-range-ii](https://github.com/nb5542-ui/leetcode-q/tree/master/0910-smallest-range-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/nb5542-ui/leetcode-q/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/nb5542-ui/leetcode-q/tree/master/0989-add-to-array-form-of-integer) |
+| [1486-xor-operation-in-an-array](https://github.com/nb5542-ui/leetcode-q/tree/master/1486-xor-operation-in-an-array) |
 | [3360-stone-removal-game](https://github.com/nb5542-ui/leetcode-q/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nb5542-ui/leetcode-q/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nb5542-ui/leetcode-q/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/nb5542-ui/leetcode-q/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/nb5542-ui/leetcode-q/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/nb5542-ui/leetcode-q/tree/master/0832-flipping-an-image) |
+| [1486-xor-operation-in-an-array](https://github.com/nb5542-ui/leetcode-q/tree/master/1486-xor-operation-in-an-array) |
 ## Counting Sort
 |  |
 | ------- |
