@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/nb5542-ui/leetcode-q/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/nb5542-ui/leetcode-q/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/nb5542-ui/leetcode-q/tree/master/1619-mean-of-array-after-removing-some-elements) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/nb5542-ui/leetcode-q/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1818-minimum-absolute-sum-difference](https://github.com/nb5542-ui/leetcode-q/tree/master/1818-minimum-absolute-sum-difference) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/nb5542-ui/leetcode-q/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/nb5542-ui/leetcode-q/tree/master/1913-maximum-product-difference-between-two-pairs) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/nb5542-ui/leetcode-q/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/nb5542-ui/leetcode-q/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/nb5542-ui/leetcode-q/tree/master/1619-mean-of-array-after-removing-some-elements) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/nb5542-ui/leetcode-q/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1818-minimum-absolute-sum-difference](https://github.com/nb5542-ui/leetcode-q/tree/master/1818-minimum-absolute-sum-difference) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/nb5542-ui/leetcode-q/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nb5542-ui/leetcode-q/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/nb5542-ui/leetcode-q/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/nb5542-ui/leetcode-q/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nb5542-ui/leetcode-q/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/nb5542-ui/leetcode-q/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/nb5542-ui/leetcode-q/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2295-replace-elements-in-an-array](https://github.com/nb5542-ui/leetcode-q/tree/master/2295-replace-elements-in-an-array) |
 | [2831-find-the-longest-equal-subarray](https://github.com/nb5542-ui/leetcode-q/tree/master/2831-find-the-longest-equal-subarray) |
