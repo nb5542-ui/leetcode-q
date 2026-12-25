@@ -704,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/nb5542-ui/leetcode-q/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nb5542-ui/leetcode-q/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/nb5542-ui/leetcode-q/tree/master/0337-house-robber-iii) |
@@ -724,6 +725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nb5542-ui/leetcode-q/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/nb5542-ui/leetcode-q/tree/master/0337-house-robber-iii) |
@@ -738,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/nb5542-ui/leetcode-q/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/nb5542-ui/leetcode-q/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/nb5542-ui/leetcode-q/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/nb5542-ui/leetcode-q/tree/master/0404-sum-of-left-leaves) |
@@ -760,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nb5542-ui/leetcode-q/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/nb5542-ui/leetcode-q/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nb5542-ui/leetcode-q/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nb5542-ui/leetcode-q/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/nb5542-ui/leetcode-q/tree/master/0337-house-robber-iii) |
