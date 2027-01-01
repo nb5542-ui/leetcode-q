@@ -528,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/nb5542-ui/leetcode-q/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/nb5542-ui/leetcode-q/tree/master/0925-long-pressed-name) |
 | [0984-string-without-aaa-or-bbb](https://github.com/nb5542-ui/leetcode-q/tree/master/0984-string-without-aaa-or-bbb) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nb5542-ui/leetcode-q/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/nb5542-ui/leetcode-q/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/nb5542-ui/leetcode-q/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1768-merge-strings-alternately](https://github.com/nb5542-ui/leetcode-q/tree/master/1768-merge-strings-alternately) |
@@ -680,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/nb5542-ui/leetcode-q/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/nb5542-ui/leetcode-q/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/nb5542-ui/leetcode-q/tree/master/0856-score-of-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nb5542-ui/leetcode-q/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Divide and Conquer
 |  |
 | ------- |
